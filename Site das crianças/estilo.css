@@ -1,0 +1,39 @@
+*{
+    box-sizing: border-box;
+}
+body{
+    margin: 0%;
+    background-color: rgba(224, 241, 255, 0.568);
+}
+#titulo{
+    background-color: lightblue;
+    color: white;
+    font-size: 30px;
+    padding: 1%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    
+}
+    
+
+.navegacao{
+    background-color: rgb(253, 253, 253);
+    margin: 10%;
+    border-radius: 50px;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    text-align: justify;
+    padding: 20px;
+    
+
+}
+.imagens{
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    width: 70%;
+    border-radius: 20px;
+}
